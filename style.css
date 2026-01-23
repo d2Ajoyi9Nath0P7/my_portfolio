@@ -1041,3 +1041,11 @@ strong {
     text-decoration: underline;
 }
 
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #f7fafc;
+    color: #718096;
+    font-size: 14px;
+    margin-top: 60px;
+}
