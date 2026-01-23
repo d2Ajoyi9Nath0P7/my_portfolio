@@ -907,3 +907,137 @@ strong {
     color: #4a5568;
     margin-bottom: 8px;
 }
+
+
+
+
+
+/* --- Education Section Styles --- */
+
+.education-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #333;
+    font-weight: 700;
+}
+
+/* Container Layout */
+.education-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Card Style */
+.education-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 500px;
+    padding: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 5px solid #007bff;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Header inside Card */
+.education-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Badge Style */
+.status-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-badge.university {
+    background-color: #e3f2fd;
+    color: #007bff;
+}
+
+.status-badge.college {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.education-date {
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Content Styles */
+.education-content h3 {
+    font-size: 1.4rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.education-degree {
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 12px;
+}
+
+.education-description {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Meta Data (CGPA & Links) */
+.education-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.cgpa-box {
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.cgpa-box i {
+    color: #fbc02d;
+    /* Star icon color */
+    margin-right: 5px;
+}
+
+.edu-link {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.edu-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
