@@ -18,7 +18,7 @@ contactForm.addEventListener('submit',function(event)
         subject : document.querySelector('#subject').value
     };
 
-    emailjs.send("service_hwxjj5s","template_3jssgxa",templateParams)
+    emailjs.send("service_hwxjj5s","template_3jssgxa",templateParams)//servie_id,template_id,templateParams
 
     .then(function(response)
     {
