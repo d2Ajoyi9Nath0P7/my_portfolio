@@ -1,9 +1,9 @@
-emailjs.init("1bYH7KcC4DjnelMHX");
+emailjs.init("1bYH7KcC4DjnelMHX"); // emailjs user ID key : public key
 const contactForm = document.querySelector('.contact-form');
 
 contactForm.addEventListener('submit',function(event)
 {
-    event.preventDefault();
+    event.preventDefault();//page refresh stop for user experience
 
     const btn = document.querySelector('.btn-submit');
     const originalText = btn.innerHTML;
